@@ -1,6 +1,6 @@
-# Loferite
+<img src="assets/Loferite-GitHub-title.png"/>
 
-**Neuroimaging Toolkit.**
+### Neuroimaging Toolkit
 
 Loferite is an iOS app for viewing neuroimaging and EEG data, intended for research and education. It is **not** a medical device and is not intended for clinical or diagnostic use.
 
